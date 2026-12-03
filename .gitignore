@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+# intermediate tables written by scripts/gen_fig05.py and scripts/gen_fig08.py
+data/fig05_tables.npz
+data/fig08_joint_table.npz
